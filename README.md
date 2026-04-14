@@ -120,7 +120,7 @@ python backend/app.py
 **Akhila Krishnan**
 
 * LinkedIn: https://www.linkedin.com/in/akhila-krishnan-a70030304
-* GitHub: https://github.com/akhilakrishnan
+* GitHub: https://github.com/Akhila2029
 
 ---
 
