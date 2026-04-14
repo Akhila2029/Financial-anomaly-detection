@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML models
+*.h5
+*.pth
+*.pkl
+
+# Data
+data/
+datasets/
+*.csv
+*.zip
+
+# Images
+*.png
+*.jpg
+
+# OS
+.DS_Store

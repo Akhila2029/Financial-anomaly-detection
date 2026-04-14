@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-background text-text font-sans antialiased;
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-white/20;
+}
+
+.card {
+  @apply bg-surface rounded-2xl p-6 shadow-apple hover:shadow-apple-lg transition-shadow duration-300;
+}
