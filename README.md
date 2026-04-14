@@ -11,7 +11,7 @@ The system integrates a complete pipeline including data preprocessing, anomaly 
 ## 🚀 Features
 
 * Detects anomalies in stock market data
-* Implements **Isolation Forest** and **Autoencoder models**
+* Implements **Isolation Forest** and **One Class SVM**
 * End-to-end pipeline for preprocessing and model training
 * Backend API for model interaction
 * Supports multi-stock analysis
